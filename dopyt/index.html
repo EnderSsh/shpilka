@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="sk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cenová ponuka a obhliadka — Shpilka</title><meta name="description" content="Pošlite nám zadanie rekonštrukcie alebo interiérových prác. Vyžiadajte si cenovú ponuku alebo obhliadku."><meta property="og:title" content="Cenová ponuka a obhliadka — Shpilka"><meta property="og:description" content="Pošlite nám zadanie rekonštrukcie alebo interiérových prác. Vyžiadajte si cenovú ponuku alebo obhliadku."><meta property="og:url" content="https://shpilka.sk/dopyt/"><meta name="robots" content="index,follow"><link rel="canonical" href="https://shpilka.sk/dopyt/"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/brand.css?v=approved-20261014-2146"><script>UPLOADCARE_PUBLIC_KEY='78744bcd2979b7b29ecc';UPLOADCARE_MULTIPLE=true;</script><script defer src="https://ucarecdn.com/libs/widget/3.x/uploadcare.full.min.js"></script></head><body class="request-page"><a class="skip-link" href="#main">Prejsť na obsah</a>
+<title>Cenová ponuka a obhliadka — Shpilka</title><meta name="description" content="Pošlite nám zadanie rekonštrukcie alebo interiérových prác. Vyžiadajte si cenovú ponuku alebo obhliadku."><meta property="og:title" content="Cenová ponuka a obhliadka — Shpilka"><meta property="og:description" content="Pošlite nám zadanie rekonštrukcie alebo interiérových prác. Vyžiadajte si cenovú ponuku alebo obhliadku."><meta property="og:url" content="https://shpilka.sk/dopyt/"><meta name="robots" content="index,follow"><link rel="canonical" href="https://shpilka.sk/dopyt/"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/brand.css?v=approved-20261014-2146"><script>UPLOADCARE_PUBLIC_KEY='78744bcd2979b7b29ecc';UPLOADCARE_MULTIPLE=true;</script><script defer src="https://ucarecdn.com/libs/widget/3.x/uploadcare.full.min.js"></script><style>
+.request-page.booking-mode .form-layout{grid-template-columns:1fr}
+.request-page.booking-mode .form-layout>aside{display:none}
+.request-page.booking-mode .form-panel{max-width:980px;width:100%;margin:auto}
+.booking-frame{width:100%;height:780px;border:0;border-radius:8px;background:#fff;margin-top:18px}
+.booking-panel p{color:var(--muted)}
+.booking-panel h2{margin-bottom:14px}
+@media(max-width:600px){.booking-frame{height:680px}}
+</style></head><body class="request-page"><a class="skip-link" href="#main">Prejsť na obsah</a>
 <header class="site-header"><nav class="wrap site-nav" aria-label="Hlavná navigácia">
 <a class="brand" href="/" aria-label="Shpilka — domov">Shpilka</a>
 <div class="links"><a href="/">Domov</a><a href="/realizacie/">Naše realizácie</a><a href="/#o-nas">O nás</a><a href="/#kontakt">Kontakt</a><a class="btn outline" href="/dopyt/?typ=ponuka">Cenová ponuka</a></div>
@@ -16,6 +24,14 @@
 <div class="field full"><p class="field-label">Fotografie / video (voliteľné)</p><div class="upload-wrapper"><input type="hidden" role="uploadcare-uploader" name="files" data-multiple="true"><p class="note">Môžete priložiť fotografie, video alebo PDF k zadaniu.</p></div></div></div>
 <div class="check"><input type="checkbox" id="gdpr" name="gdpr" required><label for="gdpr">Beriem na vedomie <a href="/ochrana-osobnych-udajov/" target="_blank" rel="noopener">informácie o spracúvaní osobných údajov</a>. Údaje budú použité na vybavenie môjho dopytu.</label></div>
 <button class="btn submit-btn" type="submit">Odoslať dopyt →</button></form>
+<section class="booking-panel" id="bookingPanel" aria-label="Rezervácia obhliadky" hidden>
+<h2 id="bookingHeading" tabindex="-1">Vyberte si voľný termín obhliadky</h2>
+<p>Zvoľte si dátum a čas podľa dostupnosti. Obsadené termíny Google Kalendár nezobrazuje.</p>
+<p>Pri rezervácii uveďte <strong>telefón, presnú adresu realizácie a stručný opis prác</strong>. Potvrdený termín sa uloží do kalendára.</p>
+<iframe id="bookingFrame" class="booking-frame" title="Google Kalendár — rezervácia obhliadky" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+<p><a class="btn" id="bookingLink" href="#" target="_blank" rel="noopener noreferrer">Otvoriť výber termínu →</a></p>
+<p class="note">Ak sa kalendár nezobrazuje priamo tu, otvorte ho tlačidlom vyššie. <a href="/dopyt/?typ=ponuka">Chcem radšej cenovú ponuku</a>.</p>
+</section>
 <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
 </div></div></main><footer class="site-footer"><div class="wrap">
 <div class="footer-row"><div><a class="brand footer-brand" href="/">Shpilka</a><p>Shpilka s. r. o.</p></div><div><p>IČO: 57827371 · DIČ: 2123134145</p><p>Karpatské námestie 7770/10A, 831 06 Bratislava – Rača</p><p><a href="mailto:shpilkaandrii@gmail.com">shpilkaandrii@gmail.com</a> · <a href="tel:+421951729585">+421 951 729 585</a></p></div></div>
@@ -23,4 +39,4 @@
 <div class="legal-footer"><a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a><a href="/cookies/">Cookies</a><button type="button" onclick="ShpilkaCookies.open()">Nastavenia cookies</button></div>
 </div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-<script src="/assets/site.js"></script><script src="/assets/request.js?v=form-fix-20261220"></script></body></html>
+<script src="/assets/site.js"></script><script src="/assets/request.js?v=form-fix-20261220"></script><script src="/assets/booking-config.js?v=20261220"></script><script src="/assets/booking.js?v=20261220"></script></body></html>
