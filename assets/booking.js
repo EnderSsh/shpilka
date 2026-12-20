@@ -6,6 +6,7 @@
   var typeField = document.getElementById('request-type');
   var externalLink = document.getElementById('bookingLink');
   var frame = document.getElementById('bookingFrame');
+  var fallback = document.getElementById('bookingFallback');
   if (!bookingPanel || !form || !typeField || !externalLink || !frame) return;
 
   // A booking flow is enabled ONLY with a real, manually verified Google booking URL.
@@ -36,14 +37,21 @@
     frame.hidden = false;
   }
 
+  var useRequestForm = false;
   function showSelectedForm() {
-    var wantsBooking = typeField.value === 'Obhliadka';
+    var wantsBooking = typeField.value === 'Obhliadka' && !useRequestForm;
     bookingPanel.hidden = !wantsBooking;
     form.hidden = wantsBooking;
     document.body.classList.toggle('booking-mode', wantsBooking);
     // Keep an on-page alternative for users whose browser blocks the embed.
     if (wantsBooking) document.getElementById('bookingHeading').focus({preventScroll:true});
   }
-  typeField.addEventListener('change', showSelectedForm);
+  typeField.addEventListener('change', function () { useRequestForm = false; showSelectedForm(); });
+  if (fallback) fallback.addEventListener('click', function () {
+    useRequestForm = true;
+    showSelectedForm();
+    var nameField = document.getElementById('name');
+    if (nameField) nameField.focus();
+  });
   showSelectedForm();
 })();
