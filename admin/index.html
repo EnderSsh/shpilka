@@ -31,7 +31,7 @@ h1{font-size:clamp(28px,5vw,46px);margin:6px 0 14px}h2{font-size:23px;margin:8px
 <div class="controls"><button type="button" class="admbtn primary" id="projectsTab">Realizácie</button><button type="button" class="admbtn" id="pricesTab">Cenník</button></div>
 <section id="ratesPanel" class="admbox hide">
 <h2>Cenník prác</h2>
-<p>Sumy v eurách vrátane DPH, bez materiálu. Zaškrtnite služby, pri ktorých chcete zobraziť ceny. Nezaškrtnuté služby budú bez cenníka.</p>
+<p>Sumy v eurách vrátane DPH, bez materiálu. Zaškrtnite služby, pri ktorých chcete zobraziť ceny. Na web sa odošlú len zaškrtnuté služby. Úpravy skrytých cien zostávajú v tomto prehliadači.</p>
 <p id="rateStatus" role="status" aria-live="polite"></p>
 <div id="ratesList"></div>
 <div class="controls"><button class="admbtn" id="rateSave">Uložiť koncept v zariadení</button><button class="admbtn" id="rateReload">Načítať z GitHubu</button><button class="admbtn primary" id="ratePublish" disabled>Publikovať cenník</button></div><p id="rateBottom" style="color:#e6c187"></p>
@@ -69,6 +69,6 @@ h1{font-size:clamp(28px,5vw,46px);margin:6px 0 14px}h2{font-size:23px;margin:8px
 </section></main>
 <script src="/admin/jszip.min.js"></script>
 <script src="/realizacie/projects.js"></script>
-<script src="/admin/cennik.js"></script>
+<script src="/admin/cennik.js?v=20261224-1"></script>
 <script src="/admin/admin.js?v=cennik1"></script>
 </body></html>

@@ -272,12 +272,15 @@ window.setupRates=({api,decodeGithubText,isConnected,isBusy})=>{
  const node=(type,value,parent)=>{
    const n=document.createElement(type);n.textContent=value;parent.append(n);return n;
  };
+ function publicPrices(services) {
+   return Object.fromEntries(Object.entries(services).filter(([,s]) => s.visible === true));
+ }
  const valid=v=>Number.isFinite(v)&&v>0&&v<=100000&&Math.abs(v*100-Math.round(v*100))<1e-7;
  function render(data){
    const fragment=document.createDocumentFragment();
    for(const g of catalog){
      const old=data[g.id];
-     if(old&&(!Array.isArray(old.values)||old.values.length!==g.rows.length||!old.values.every(valid)))throw Error('Neplatné ceny: '+g.title);
+     if(old&&(typeof old.visible!=='boolean'||!Array.isArray(old.values)||old.values.length!==g.rows.length||!old.values.every(valid)))throw Error('Neplatné ceny: '+g.title);
      const box=node('details','',fragment);box.open=g===catalog[0];
      const title=node('summary',g.title,box);
      const label=node('label','',box),toggle=node('input','',label);
@@ -338,7 +341,7 @@ window.setupRates=({api,decodeGithubText,isConnected,isBusy})=>{
    try{
      const file=await getRemote(),data=JSON.parse(decodeGithubText(file));
      if(data.version!==1||!data.services||Object.keys(data.services).some(k=>!catalog.some(g=>g.id===k)))throw Error('Neznáma verzia cenníka.');
-     render(data.services);initial=JSON.stringify(read());sha=file.sha;seen=true;dirty=false;
+     render(data.services);initial=JSON.stringify(publicPrices(read()));sha=file.sha;seen=true;dirty=false;
      notify('Načítané. Pred zverejnením skontrolujte ceny aj viditeľnosť.');
      try{
        if(!restore)localStorage.removeItem(key);
@@ -358,15 +361,21 @@ window.setupRates=({api,decodeGithubText,isConnected,isBusy})=>{
    if(!sha||!isConnected()||loading||isBusy())return notify('Skontrolujte pripojenie a počkajte na dokončenie publikovania.');
    try{
      const services=read();
-     if(JSON.stringify(services)===initial)return notify('Cenník je bez zmien.');
+     const selected=publicPrices(services);
+     if(JSON.stringify(selected)===initial)return notify('Zverejnené ceny sú bez zmien. Rozpracované ceny uložte ako koncept.');
      const names=catalog.filter(g=>services[g.id].visible).map(g=>g.title);
      if(!confirm('Publikovať ceny na shpilka.sk? Viditeľné služby: '+(names.join(', ')||'žiadne')+'. Ostatné cenníky sa skryjú.'))return;
      loading=true;sync();notify('Publikujem cenník…');
      if((await getRemote()).sha!==sha)throw Error('Ceny boli medzičasom upravené. Načítajte aktuálnu verziu z GitHubu.');
-     const data={version:1,services};
+     const data={version:1,services:selected};
      const result=await api(path,{method:'PUT',body:{branch:'main',message:'Aktualizácia cenníka služieb',sha,content:btoa(JSON.stringify(data,null,2))}});
-     sha=result.content.sha;initial=JSON.stringify(services);dirty=false;
-     try{localStorage.removeItem(key)}catch{}
+     sha=result.content.sha;initial=JSON.stringify(selected);dirty=false;
+     try{
+       if(names.length===catalog.length)localStorage.removeItem(key);
+       else localStorage.setItem(key,JSON.stringify({sha,data:services}));
+     }catch{
+       return notify('Cenník bol publikovaný. Miestny koncept skrytých cien sa nepodarilo uložiť.');
+     }
      notify('Cenník uložený na GitHube. Po nasadení sa zobrazí na webe. Počet zobrazených služieb: '+names.length);
    }catch(e){notify('Cenník nebol publikovaný. '+e.message)}
    finally{loading=false;sync()}
