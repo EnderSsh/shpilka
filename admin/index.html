@@ -17,6 +17,28 @@ h1{font-size:clamp(28px,5vw,46px);margin:6px 0 14px}h2{font-size:23px;margin:8px
 #message{white-space:pre-wrap;line-height:1.55;color:#d9b77b;min-height:25px}.notice{font-size:13px;color:#b4c3af}.hide{display:none!important}.pill{font-size:12px;border:1px solid #536750;padding:3px 8px;border-radius:30px}
 @media(max-width:700px){.fields{grid-template-columns:1fr}.span2{grid-column:auto}.photoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.item{flex-wrap:wrap}.item img{width:86px;height:69px}.item .controls{width:100%}}
 #rateStatus{color:#e6c187}#ratesList details{border-top:1px solid #536750;padding:15px 0}#ratesList summary{cursor:pointer;font-size:18px;font-weight:bold}#ratesList label{display:flex;align-items:center;gap:12px;padding:10px 0}#ratesList label span{flex:1;min-width:0}#ratesList small{display:block;color:#bbc6b8}#ratesList input[type=number]{width:100px;padding:10px;color:white;background:#121712;border:1px solid #64755f;border-radius:6px;font-size:16px}#ratesList input[type=checkbox]{width:20px;height:20px;accent-color:#d9b77b}
+#compareBox{margin:12px 0;padding:14px;background:#151b17;border:1px solid #536750;border-radius:10px}
+#compareTitle{color:#e6c187;cursor:pointer;font-weight:600}
+#compareBody strong{display:block;margin:16px 0 8px;overflow-wrap:anywhere}
+.diffPhotos{display:flex;flex-wrap:wrap;gap:12px}
+.diffPhotos div{max-width:138px;flex:0 1 43%;min-width:0}
+.diffPhotos img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#101411}
+.diffPhotos span{display:block;font-size:13px;overflow-wrap:anywhere}
+#removeReview{background:#1b221b;color:#f5f4ed;border:1px solid #536750;border-radius:12px;padding:22px;width:min(620px,96vw);max-height:90vh;overflow:auto}
+#removeReview::backdrop{background:#000b}
+#removeReview h2{margin-bottom:12px}#removeReview p{margin:10px 0;font-size:15px}
+#archiveChoice{padding:10px 0;cursor:pointer}
+#archiveChoice input{width:20px;vertical-align:middle;accent-color:#d9b77b}
+#deleteCount{color:#ebc786;font-weight:bold}
+#deletePreview summary{cursor:pointer;text-decoration:underline}
+#deleteFiles{max-height:36vh;overflow:auto;overflow-wrap:anywhere}
+#deleteFiles h3{margin:14px 0 6px;font-size:14px}
+.deleteThumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:7px}
+.deleteThumbs a{font-size:11px;color:#d9b77b;overflow-wrap:anywhere}
+.deleteThumbs img{width:100%;aspect-ratio:1;object-fit:contain}
+#removeReview .controls{margin-top:16px}
+#deleteConfirm{border-color:#dc9a82;color:#ffcfbc}
+#compareBox[hidden],#archiveChoice[hidden],#deletePreview[hidden]{display:none!important}
 </style></head>
 <body><header class="site-header"><nav class="wrap site-nav"><a class="brand" href="/">Shpilka</a><div class="links"><a href="/realizacie/">Naše realizácie</a><a href="/">Domov</a></div></nav></header>
 <main class="adm">
@@ -39,9 +61,11 @@ h1{font-size:clamp(28px,5vw,46px);margin:6px 0 14px}h2{font-size:23px;margin:8px
 <section id="portfolioPanel">
 <div class="admbox">
 <h2>2. Existujúce realizácie</h2>
-<div class="controls"><button class="admbtn primary" id="newBtn">+ Nová realizácia</button><label class="admbtn">Import pripraveného balíka ZIP<input id="zipInput" style="display:none" type="file" accept=".zip,application/zip"></label><button class="admbtn" id="refreshBtn">Načítať aktuálny web (zahodiť koncept)</button></div>
-<p class="notice">Balík ZIP obsahuje súbor realizacie/projects.js a fotografie v realizacie/foto/. Import pripraví zmeny; na web sa zapíšu až po kliknutí na „Publikovať na webe“.</p>
-<p id="listStatus" role="status" aria-live="polite" class="notice" style="color:#d9b77b"></p><div id="list"></div>
+<div class="controls"><button class="admbtn primary" id="newBtn">+ Nová realizácia</button><label class="admbtn">Import pripraveného balíka ZIP<input id="zipInput" style="display:none" type="file" accept=".zip,application/zip"></label><button class="admbtn" type="button" id="downloadDraft">Stiahnuť koncept (.zip)</button><button class="admbtn" id="refreshBtn">Načítať aktuálny web (zahodiť koncept)</button></div>
+<p class="notice">Záloha konceptu obsahuje výber a poradie fotiek, texty a nové súbory. Fotografie uložené na GitHube sa do ZIP nekopírujú. Koncept obnovíte cez import ZIP.</p>
+<p id="listStatus" role="status" aria-live="polite" class="notice" style="color:#d9b77b"></p>
+<details id="compareBox" open hidden><summary id="compareTitle"></summary><div id="compareBody"></div></details>
+<div id="list"></div>
 </div>
 <div class="admbox hide" id="editor">
 <div class="controls" style="justify-content:space-between"><h2 id="editorTitle">Nová realizácia</h2><button class="admbtn" id="cancelBtn">Zavrieť</button></div>
@@ -62,13 +86,23 @@ h1{font-size:clamp(28px,5vw,46px);margin:6px 0 14px}h2{font-size:23px;margin:8px
 </div>
 <div class="admbox" id="publishBox">
 <h2>3. Publikovanie na shpilka.sk</h2>
-<p id="summary">Zatiaľ bez zmien.</p><div class="controls"><button class="admbtn primary" id="publishBtn" disabled>Publikovať na webe</button><a class="admbtn" href="/realizacie/" target="_blank" rel="noopener">Pozrieť realizácie</a></div>
-<p class="notice">Pri veľkom importe nechajte kartu otvorenú až do potvrdenia dokončenia. Fotografovanie a ostatné sekcie hlavného webu sa nemenia. Importovaná verzia nahradí doterajší zoznam realizácií, staré súbory však zostanú v repozitári ako záloha.</p>
+<p id="summary">Zatiaľ bez zmien.</p><div class="controls"><button class="admbtn primary" id="publishBtn" disabled>Publikovať na webe</button><a class="admbtn" href="/realizacie/" target="_blank" rel="noopener">Pozrieť realizácie</a><button type="button" class="admbtn" id="cleanBtn" disabled>Vyčistiť nepoužívané fotografie</button></div>
+<p class="notice">Pred odstránením súborov uvidíte ich počet a náhľady. Fotografie používané na iných stránkach webu zostanú zachované. Nezatvárajte kartu, kým sa publikovanie nedokončí.</p>
 <p id="message" role="status" aria-live="polite"></p>
 </div>
 </section></main>
+<dialog id="removeReview" aria-labelledby="deleteHeading">
+  <h2 id="deleteHeading">Kontrola fotografií</h2>
+  <p id="deleteNote"></p>
+  <p id="protectedNote"></p>
+  <label id="archiveChoice"><input id="includeArchive" type="checkbox" checked> <span id="archiveLabel"></span></label>
+  <p id="deleteCount"></p>
+  <details id="deletePreview"><summary>Zobraziť fotografie na odstránenie</summary><div id="deleteFiles"></div></details>
+  <p>Po potvrdení sa súbory odstránia z aktuálnej verzie webu aj repozitára. V histórii GitHubu zostanú staršie verzie. Skontrolujte aj prípadné koncepty v iných kartách.</p>
+  <div class="controls"><button type="button" class="admbtn" id="deleteCancel" autofocus>Zrušiť</button><button type="button" class="admbtn" id="deleteConfirm">Potvrdiť</button></div>
+</dialog>
 <script src="/admin/jszip.min.js"></script>
 <script src="/realizacie/projects.js"></script>
 <script src="/admin/cennik.js?v=20261224-1"></script>
-<script src="/admin/admin.js?v=cennik1"></script>
+<script src="/admin/admin.js?v=gallery-20261224-2"></script>
 </body></html>
