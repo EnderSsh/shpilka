@@ -820,29 +820,14 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_23_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/004.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_1_2026-08-17_20-55-19.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/005.jpg",
         "stage": "Fotogaléria",
         "original": "photo_1_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/006.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_2_2026-08-17_20-55-19.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/007.jpg",
         "stage": "Fotogaléria",
         "original": "photo_2_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/008.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_3_2026-08-17_20-55-19.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/009.jpg",
@@ -860,49 +845,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_4_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/012.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_5_2026-08-17_20-55-19.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/013.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_5_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/014.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_6_2026-08-17_20-55-19.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/015.jpg",
         "stage": "Fotogaléria",
         "original": "photo_6_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/016.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_7_2026-08-17_20-55-19.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/017.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_7_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/018.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_8_2026-08-17_20-55-19.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/019.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_8_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/020.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_9_2026-08-17_20-55-19.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/021.jpg",
@@ -910,19 +855,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_9_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/022.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_10_2026-11-17_10-46-20.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/023.jpg",
         "stage": "Fotogaléria",
         "original": "photo_11_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/024.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_12_2026-11-17_10-46-20.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/025.jpg",
@@ -933,21 +868,6 @@ window.SHPILKA_PROJECTS = [
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/026.jpg",
         "stage": "Fotogaléria",
         "original": "photo_14_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/027.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_15_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/028.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_16_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/029.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_17_2026-11-17_10-46-20.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/030.jpg",
@@ -965,29 +885,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_20_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/033.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_21_2026-08-17_20-51-37.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/034.jpg",
         "stage": "Fotogaléria",
         "original": "photo_21_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/035.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_22_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/036.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_23_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/037.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_24_2026-08-17_20-51-37.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/038.jpg",
@@ -995,151 +895,12 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_25_2026-08-17_20-51-37.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/039.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_25_2026-08-17_21-06-48.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/040.jpg",
         "stage": "Fotogaléria",
         "original": "photo_25_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/041.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_26_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/042.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_26_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/043.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_27_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/044.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_27_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/045.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_28_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/046.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_29_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/047.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_30_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/048.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_31_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/049.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_32_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/050.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_33_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/051.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_34_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/052.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_35_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/053.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_36_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/054.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_37_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/055.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_38_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/056.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_38_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/057.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_39_2026-08-17_20-51-37.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/058.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_39_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/059.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_40_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/060.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_41_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/061.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_42_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/062.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_43_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/063.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_44_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/064.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_47_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/065.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_48_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/066.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_52_2026-08-17_21-06-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/067.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_53_2026-08-17_21-06-48.jpg"
       }
-    ]
+    ],
+    "note": ""
   },
   {
     "id": "dom-sadrokarton-kazety-malovanie-100",
