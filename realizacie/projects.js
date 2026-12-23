@@ -1403,114 +1403,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_31_2026-11-17_11-20-17.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/005.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_1_2026-11-17_11-20-17.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/006.jpg",
         "stage": "Fotogaléria",
         "original": "photo_1_2026-11-17_11-23-48.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/007.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_2_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/008.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_3_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/009.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_4_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/010.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_5_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/011.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_6_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/012.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_7_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/013.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_8_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/014.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_9_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/015.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_10_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/016.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_11_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/017.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_12_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/018.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_13_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/019.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_14_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/020.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_15_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/021.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_16_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/022.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_17_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/023.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_18_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/024.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_19_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/025.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_20_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/026.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_21_2026-11-17_11-20-17.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/027.jpg",
@@ -1521,47 +1416,8 @@ window.SHPILKA_PROJECTS = [
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/028.jpg",
         "stage": "Fotogaléria",
         "original": "photo_23_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/029.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_24_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/030.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_25_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/031.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_26_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/032.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_27_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/033.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_28_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/034.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_29_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/035.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_30_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/036.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_31_2026-11-17_11-20-17.jpg"
       }
-    ]
+    ],
+    "note": ""
   }
 ];
