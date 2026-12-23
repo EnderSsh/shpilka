@@ -3,8 +3,13 @@
   const GA_MEASUREMENT_ID = 'G-SYX0HGGWMW';
   const META_PIXEL_ID = '1237004418599519';
 
+  let sessionChoice;
   function getConsent() {
-    try { return JSON.parse(localStorage.getItem(CONSENT_KEY)); } catch (_) { return null; }
+    if (sessionChoice) return sessionChoice;
+    try {
+      const choice = JSON.parse(localStorage.getItem(CONSENT_KEY));
+      return typeof choice?.analytics === 'boolean' && typeof choice?.marketing === 'boolean' ? choice : null;
+    } catch (_) { return null; }
   }
 
   function setConsent(analytics, marketing) {
@@ -14,7 +19,19 @@
       marketing: !!marketing,
       updatedAt: new Date().toISOString()
     };
-    localStorage.setItem(CONSENT_KEY, JSON.stringify(value));
+    sessionChoice = value;
+    try { localStorage.setItem(CONSENT_KEY, JSON.stringify(value)); } catch (_) {}
+    window['ga-disable-' + GA_MEASUREMENT_ID] = !value.analytics;
+    if (window.__shpilkaMetaLoaded && window.fbq)
+      window.fbq('consent', value.marketing ? 'grant' : 'revoke');
+    const removeCookie = name => {
+      for (const suffix of ['', ';domain=' + location.hostname, ';domain=.shpilka.sk'])
+        document.cookie = name + '=;max-age=0;path=/' + suffix;
+    };
+    for (const raw of document.cookie.split(';')) {
+      const name = raw.split('=')[0].trim();
+      if ((!value.analytics && /^_ga($|_)/.test(name)) || (!value.marketing && /^_fb[pc]$/.test(name))) removeCookie(name);
+    }
     if (value.analytics) loadAnalytics();
     if (value.marketing) loadMetaPixel();
     hideBanner();
@@ -81,7 +98,7 @@
       if (href.startsWith('tel:')) trackEvent('click_phone', { link_url: href, link_text: (a.textContent || '').trim() });
       else if (/wa\.me|whatsapp\.com/i.test(href)) trackEvent('click_whatsapp', { link_url: href });
       else if (href.startsWith('mailto:')) trackEvent('click_email', { link_url: href });
-      else if (/^\/dopyt\/?(?:$|[?#])/.test(href)) trackEvent('begin_lead_form', { link_url: href });
+      else if (/^\/dopyt\/?(?:$|[?#])/.test(href) || href.startsWith('https://calendar.app.google/')) trackEvent('begin_lead_form', { link_url: href });
     });
   }
 
@@ -139,4 +156,21 @@
   window.ShpilkaAnalytics = { event: trackEvent };
   window.ShpilkaMeta = { event: trackMetaEvent };
   document.addEventListener('DOMContentLoaded', () => { renderBanner(false); setupLeadTracking(); });
+})();
+
+(() => {
+  const button = document.querySelector('.navbtn');
+  const menu = document.getElementById('navlinks');
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+  if (!button || !menu) return;
+  const toggle = open => {
+    menu.classList.toggle('open',open);
+    button.setAttribute('aria-expanded',String(open));
+  };
+  button.addEventListener('click',() => toggle(!menu.classList.contains('open')));
+  document.addEventListener('click',e => { if (!button.contains(e.target)) toggle(false) });
+  document.addEventListener('keydown',e => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) { toggle(false); button.focus() }
+  });
 })();

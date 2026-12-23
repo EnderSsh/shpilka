@@ -225,5 +225,6 @@ $('saveBtn').onclick=function(){saveEdit(false)};$('savePublishBtn').onclick=fun
 $('zipInput').onchange=onZip;$('publishBtn').onclick=publish;
 $('refreshBtn').onclick=refreshProjects;
 window.addEventListener('beforeunload',function(e){if(changed){e.preventDefault();e.returnValue=''}});
+if(window.setupRates)window.setupRates({api,decodeGithubText,isConnected:()=>connected,isBusy:()=>busy});
 render();if(draftRestored)msg('Načítaný starší miestny koncept. Môže sa líšiť od publikovaných realizácií. Ak vidíte už zmazaný testovací projekt, kliknite na „Načítať aktuálny web (zahodiť koncept)“.');else fetchRemoteProjects().then(function(actual){if(!changed){projects=actual;render();msg('Zoznam aktuálny: '+projects.length+' realizácií.')}}).catch(function(e){console.warn('Live site refresh failed',e)});
 })();
