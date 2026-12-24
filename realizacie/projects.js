@@ -9,8 +9,13 @@ window.SHPILKA_PROJECTS = [
     "description": "Kompletná rekonštrukcia 3-izbového bytu s rozlohou 66 m² v bratislavskej mestskej časti Podunajské Biskupice.\n\nProjekt zahŕňal rozsiahle búracie a stavebné práce, nové rozvody elektroinštalácie a vody, úpravu dispozície bytu a kompletné dokončovacie práce.\n\nPôvodný interiér prešiel zásadnou premenou – od odstránenia starých konštrukcií a povrchov až po finálne dokončenie moderného obytného priestoru.\n\nCelú rekonštrukciu sme zrealizovali za 6 týždňov.\n\nRozsah realizovaných prác\n\n1. Prípravné a búracie práce\n\nKompletné vypratanie bytu vrátane pôvodného nábytku a zariadenia.\n\nDemontáž interiérových dverí a odstránenie starých podláh.\n\nDemontáž pôvodných radiátorov.\n\nOdstránenie pôvodných obkladov, dlažieb a sanitárneho vybavenia kúpeľne.\n\nOsekanie pôvodných omietok v celom byte.\n\nBúranie vybraných priečok a úprava dispozície bytu.\n\nRozšírenie a úprava dverových otvorov.\n\nPriebežné čistenie priestorov, odvoz a likvidácia stavebného odpadu.\n\n2. Stavebné práce a nové rozvody\n\nMurovanie nových priečok a stavebné úpravy dispozície.\n\nRealizácia nových elektroinštalačných rozvodov.\n\nRealizácia nových rozvodov vody.\n\nPríprava a penetrácia podkladov.\n\nVystuženie stien sklotextilnou sieťkou do lepiacej stierky.\n\nVyrovnanie stien a realizácia nových omietok.\n\nMontáž nových sadrokartónových podhľadov.\n\nVýmena vstupných dverí.\n\n3. Dokončovacie práce\n\nFinálne úpravy a maľovanie stien a stropov.\n\nRealizácia obkladov a dlažieb v kúpeľni.\n\nVyrovnanie podláh samonivelačnou hmotou.\n\nPokládka laminátových podláh.\n\nMontáž podlahových líšt.\n\nMontáž interiérových dverí.\n\nMontáž sanitárneho vybavenia.\n\nFinálne dokončovacie práce a upratovanie priestorov.\n\nVýsledok realizácie\n\nVýsledkom je kompletne zrekonštruovaný 3-izbový byt s novou dispozíciou, modernými povrchmi a obnovenými technickými rozvodmi.\n\nOd prvotného vypratania až po finálne dokončenie sme zabezpečili komplexnú realizáciu stavebných a dokončovacích prác v priebehu 6 týždňov.",
     "result": "",
     "services": [],
-    "cover": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/001.jpg",
+    "cover": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/008.jpg",
     "images": [
+      {
+        "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/008.jpg",
+        "stage": "Fotogaléria",
+        "original": "photo_27_2026-08-17_20-55-19.jpg"
+      },
       {
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/001.jpg",
         "stage": "Fotogaléria",
@@ -37,9 +42,14 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_24_2026-08-17_20-55-19.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/008.jpg",
+        "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/006.jpg",
         "stage": "Fotogaléria",
-        "original": "photo_27_2026-08-17_20-55-19.jpg"
+        "original": "photo_25_2026-08-17_20-55-19.jpg"
+      },
+      {
+        "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/007.jpg",
+        "stage": "Fotogaléria",
+        "original": "photo_26_2026-08-17_20-55-19.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-podunajske-biskupice-66/009.jpg",
@@ -206,29 +216,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_23_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/005.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_1_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/007.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_2_2026-11-17_10-46-20.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/009.jpg",
         "stage": "Fotogaléria",
         "original": "photo_3_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/010.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_4_2026-08-17_20-55-19.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/011.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_4_2026-11-17_10-46-20.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/015.jpg",
@@ -241,19 +231,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_9_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/023.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_11_2026-11-17_10-46-20.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/025.jpg",
         "stage": "Fotogaléria",
         "original": "photo_13_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/026.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_14_2026-11-17_10-46-20.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/030.jpg",
@@ -261,19 +241,9 @@ window.SHPILKA_PROJECTS = [
         "original": "photo_18_2026-11-17_10-46-20.jpg"
       },
       {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/031.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_19_2026-11-17_10-46-20.jpg"
-      },
-      {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/032.jpg",
         "stage": "Fotogaléria",
         "original": "photo_20_2026-11-17_10-46-20.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/034.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_21_2026-11-17_10-46-20.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-2izbovy-ruzinov-52/038.jpg",
@@ -429,11 +399,6 @@ window.SHPILKA_PROJECTS = [
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/004.jpg",
         "stage": "Fotogaléria",
         "original": "photo_31_2026-11-17_11-20-17.jpg"
-      },
-      {
-        "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/006.jpg",
-        "stage": "Fotogaléria",
-        "original": "photo_1_2026-11-17_11-23-48.jpg"
       },
       {
         "src": "/realizacie/foto/rekonstrukcia-3izbovy-ruzinov-74/027.jpg",
