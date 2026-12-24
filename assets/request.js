@@ -4,6 +4,9 @@
   const requestType = document.getElementById('request-type');
   const subject = document.getElementById('subject');
   const status = document.getElementById('form-status');
+  const success = document.getElementById('requestSuccess');
+  const successHeading = document.getElementById('requestSuccessHeading');
+  const newRequest = document.getElementById('newRequest');
   const button = form.querySelector('.submit-btn');
   const files = form.querySelector('[role="uploadcare-uploader"]');
   const requestedMode = new URLSearchParams(window.location.search).get('typ');
@@ -24,8 +27,28 @@
     status.classList.toggle('error', error);
     status.hidden = false;
     status.focus({preventScroll: true});
-    status.scrollIntoView({block: 'center', behavior: 'instant'});
+    status.scrollIntoView({block: 'center', behavior: 'auto'});
   }
+
+  function confirmSubmission(uploader) {
+    // Replace the form with a persistent confirmation. Mobile autofill or
+    // delayed upload-widget change events must not dismiss it.
+    status.hidden = true;
+    form.hidden = true;
+    success.hidden = false;
+    successHeading.focus({preventScroll: true});
+    success.scrollIntoView({block: 'center', behavior: 'auto'});
+    clearSubmittedFields(uploader);
+  }
+
+  newRequest.addEventListener('click', () => {
+    success.hidden = true;
+    status.hidden = true;
+    form.hidden = false;
+    const name = document.getElementById('name');
+    name.focus({preventScroll: true});
+    name.scrollIntoView({block: 'center', behavior: 'auto'});
+  });
 
   function getUploader() {
     if (!files || !window.uploadcare) return null;
@@ -50,7 +73,7 @@
   // a successful submission from an error. The original HTML POST remains
   // available for browsers without fetch or JavaScript.
   form.addEventListener('submit', async function (event) {
-    if (sending || !form.reportValidity()) {
+    if (sending || form.hidden || !form.reportValidity()) {
       event.preventDefault();
       return;
     }
@@ -93,10 +116,18 @@
       form.removeAttribute('aria-busy');
     }
 
-    if (response?.ok && result && (result.ok === true || typeof result.next === 'string') &&
-        result.ok !== false && !result.error && !result.errors?.length) {
-      clearSubmittedFields(uploader);
-      showStatus('Ďakujeme! Váš dopyt bol úspešne odoslaný. Čoskoro vás budeme kontaktovať.', false);
+    // Formspree documents HTTP 2xx as the success signal for AJAX.
+    // Require a JSON object (or 204) to avoid mistaking an HTML challenge
+    // or redirect page for successful delivery. Accept different JSON
+    // success shapes, but reject explicit failures and validation errors.
+    const rejected = result?.ok === false || result?.success === false ||
+      Boolean(result?.error) || (Array.isArray(result?.errors)
+        ? result.errors.length > 0 : Boolean(result?.errors));
+    const accepted = response?.ok && !rejected &&
+      (response.status === 204 || (result !== null && typeof result === 'object' && !Array.isArray(result)));
+
+    if (accepted) {
+      confirmSubmission(uploader);
     } else if (response?.status === 429) {
       showStatus('Príliš veľa požiadaviek. Skúste to o chvíľu znova. Vyplnené údaje zostali zachované.', true);
     } else if (response && !response.ok && response.status < 500) {
